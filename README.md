@@ -1,5 +1,13 @@
 ## Hi there 👋
 
+### 🔬 Research Lines
+
+- **Bayesian inference & model selection**, with foundational contributions to hypothesis testing and objective priors.  
+- **High‑dimensional computation**, developing efficient algorithms for complex Bayesian model choice.  
+- **Applied statistical methodology**, including change‑point detection, zero‑inflated spatial models, and advanced variable‑selection tools.  
+- **Interdisciplinary collaborations** across archaeology, engineering, chemical kinetics, and health sciences.  
+- **R package development**, maintaining the CRAN packages **BayesVarSel** and **SAVE**.
+
 <!--
 **gongardo/gongardo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
